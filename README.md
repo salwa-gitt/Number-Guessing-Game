@@ -1,93 +1,42 @@
-# Number Guessing Game (Python CLI)
+# 🎯 Number Guessing Game
 
-A command-line number guessing game where the player tries to guess a randomly generated number within a user-defined range. The game includes attempt limits, feedback system, and best score tracking.
+A simple command-line number guessing game built with Python.  
+The player must guess a randomly generated number within a limited number of attempts.
 
-## Features
+---
 
-- User-defined number range (dynamic difficulty)
-- Random number generation within range
-- Limited attempts per round (5 tries)
-- Hints system:
-  - Too high / Too low feedback
-- Best score tracking (minimum attempts record)
-- Replay system (continuous gameplay loop)
-- Input validation with error handling
+## 🚀 Features
 
-## Tech Stack
+- Custom number range (user-defined min and max)
+- Random number generation
+- Limited attempts system (5 tries)
+- Feedback system (Too high / Too low)
+- Best score tracking during session
+- Input validation for safe execution
+- Replay option after each game
+
+---
+
+## 🧠 How It Works
+
+- User enters a minimum and maximum range
+- The program generates a random number within that range
+- Player tries to guess the number
+- After each guess, hints are provided
+- Game ends when:
+  - The number is guessed correctly, or
+  - Attempts run out
+
+---
+
+## 🛠️ Tech Stack
 
 - Python 3
-- Random module
+- random module (built-in)
 
-## Project Structure
+---
+
+## ▶️ How to Run
 
 ```bash
-├── main.py
-└── README.md
-```
-
-## How It Works
-
-1. User enters minimum and maximum range
-2. System generates a random number in that range
-3. Player guesses the number
-4. After each guess:
-   - System gives feedback (too high / too low)
-   - Attempts decrease
-5. Player wins by guessing correctly within 5 tries
-6. Game tracks best score across sessions
-
-## Example Gameplay
-
-```
-Enter the minimum number: 1
-Enter the maximum number: 10
-
-Guess the number between 1 and 10: 5
-Too high! Try again. Attempts left: 4
-
-Guess the number between 1 and 10: 3
-Too low! Try again. Attempts left: 3
-
-Guess the number between 1 and 10: 4
-Congratulations! You guessed the number in 3 attempts.
-Best Score: 3
-```
-
-## Key Functions
-
-### `specify_range()`
-Takes user input for range and generates a random target number.
-
-### `guess_num(min, max)`
-Handles validated user guesses within range.
-
-### `guessing_game(guess)`
-Core game logic including attempt tracking and win/loss conditions.
-
-## Concepts Demonstrated
-
-- Random number generation
-- Input validation
-- Loop control systems
-- Exception handling (try/except)
-- Game state tracking
-- Best score persistence (session-based)
-- CLI game architecture
-
-## Future Improvements
-
-- Add difficulty levels (easy / medium / hard)
-- Store best score permanently using files or database
-- Add timer-based challenge mode
-- Add hint system (e.g., closer/farther feedback)
-- Convert into GUI or web-based game
-- Add leaderboard system
-- AI-generated adaptive difficulty
-
-## Learning Outcome
-
-This project demonstrates core problem-solving logic, user interaction handling, and game loop design in Python.
-
-## Author
-
-Built by Salwa
+python number_guessing_game.py
